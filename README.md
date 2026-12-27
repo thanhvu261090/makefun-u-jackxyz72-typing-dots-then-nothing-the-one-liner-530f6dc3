@@ -9,6 +9,12 @@ A one-line entry (no more than 140 characters) for the make.fun bounty
 thought while watching someone type a reply, then stop — typing dots
 blinking, then gone, and the message never arrives.
 
+## Finisher note
+
+The joke turns on waiting so long the instant noodles go soft, while
+the vanished dots suggest either a breakup speech or an 'ok' that
+felt too risky to send.
+
 ## Run
 
 ```sh
